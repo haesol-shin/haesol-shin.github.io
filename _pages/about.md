@@ -23,6 +23,7 @@ I am an undergraduate student majoring in Artificial Intelligence at Chungnam Na
 I am currently an undergraduate researcher at DOLAB (Prof. Sangmook Kim), where I work on speech synthesis and speaker consistency. My research interests are speech and multimodal generation, and attention and conditioning in generative models.
 
 <!-- BEGIN:facts -->
+
 ### Research Interests
 
 - Speech and multimodal generation
@@ -38,5 +39,5 @@ I am currently an undergraduate researcher at DOLAB (Prof. Sangmook Kim), where 
 - **Undergraduate Researcher**, DOLAB  
   Sep. 2025 - Present
 - **Undergraduate Summer School**, UIUC  
-  Jul. 2026 - Aug. 2026
+ Jul. 2026 - Aug. 2026
 <!-- END:facts -->

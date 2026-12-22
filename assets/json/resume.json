@@ -111,43 +111,25 @@
       "position": "Education Director",
       "startDate": "2025-01-01",
       "endDate": "2025-12-01",
-      "highlights": [
-        "Designed and taught a semester-long AI curriculum (Git, neural networks, Transformers, RL) for ~50 members."
-      ]
+      "highlights": ["Designed and taught a semester-long AI curriculum (Git, neural networks, Transformers, RL) for ~50 members."]
     }
   ],
   "skills": [
     {
       "name": "Languages",
-      "keywords": [
-        "Python",
-        "Kotlin",
-        "Java",
-        "C/C++"
-      ]
+      "keywords": ["Python", "Kotlin", "Java", "C/C++"]
     },
     {
       "name": "Frameworks",
-      "keywords": [
-        "PyTorch",
-        "Hugging Face Transformers"
-      ]
+      "keywords": ["PyTorch", "Hugging Face Transformers"]
     },
     {
       "name": "Tools",
-      "keywords": [
-        "Git / GitHub",
-        "Linux",
-        "Gradle",
-        "FastAPI"
-      ]
+      "keywords": ["Git / GitHub", "Linux", "Gradle", "FastAPI"]
     },
     {
       "name": "Interests",
-      "keywords": [
-        "Speech and Multimodal Generation",
-        "Attention and Conditioning in Generative Models"
-      ]
+      "keywords": ["Speech and Multimodal Generation", "Attention and Conditioning in Generative Models"]
     }
   ]
 }
