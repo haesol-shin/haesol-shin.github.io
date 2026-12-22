@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "Publications",
-          description: "Publications will be added as available.",
+          description: "* equal contribution",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -35,16 +35,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "projects-pyrepl",
-          title: 'PyREPL',
-          description: "UI-enabled Python REPL for Android, iOS, and desktop environments.",
+            },},{id: "projects-lectural",
+          title: 'lectural',
+          description: "PyPI package that turns video and audio into timestamped transcripts and OCR&#39;d frames that agents can verify.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/pyrepl/";
-            },},{id: "projects-toolchain",
-          title: 'toolchain',
-          description: "Python multiplatform build plugin and toolchain for Kotlin Multiplatform Mobile workflows.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/toolchain/";
+              window.location.href = "/projects/lectural/";
             },},{id: "projects-voicestudio",
           title: 'VoiceStudio',
           description: "Unified toolkit for text-style prompted speech synthesis and voice editing.",
