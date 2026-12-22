@@ -3,7 +3,7 @@
     "name": "Haesol Shin",
     "label": "Undergraduate Researcher",
     "email": "haesol.me@gmail.com",
-    "summary": "Undergraduate student majoring in Artificial Intelligence at Chungnam National University. Undergraduate research assistant at DOLAB (Prof. Sangmook Kim), interested in Text-to-Speech, speech synthesis, controllable speech generation, and generative AI. Also actively exploring AI agents and agentic workflows, including contributing to open-source AI coding agent projects.",
+    "summary": "Undergraduate student majoring in Artificial Intelligence at Chungnam National University. Undergraduate researcher at DOLAB (Prof. Sangmook Kim). Research interests: speech and multimodal generation; attention and conditioning in generative models.",
     "location": {
       "city": "Daejeon",
       "countryCode": "KR",
@@ -26,102 +26,128 @@
     {
       "institution": "Chungnam National University",
       "area": "Artificial Intelligence",
-      "studyType": "B.S.",
+      "studyType": "B.S. (expected)",
       "startDate": "2024-03-01",
       "endDate": "2028-02-01"
     }
   ],
   "work": [
     {
-      "name": "DOLAB (Data Optimization Lab), Chungnam National University",
+      "name": "Data Optimization Lab (DOLAB), Chungnam National University",
       "position": "Undergraduate Researcher",
       "startDate": "2025-09-01",
       "endDate": "Present",
-      "summary": "Text-to-Speech (TTS), Speech Synthesis, Generative AI",
+      "summary": "Speech synthesis, speaker consistency",
       "highlights": [
-        "First-authored \"Analyzing and Improving Voice Consistency in Voice Design TTS,\" accepted to the Korea Computer Congress (KCC) 2026 as a Regular Track oral presentation.",
-        "Studied speaker identity drift in natural-language-guided TTS; designed a training pipeline with special conditioning tokens and teacher-forcing-based consistency loss.",
-        "Built a reproducible benchmark dataset; evaluated voice consistency via generation-to-generation cosine similarity of speaker embeddings."
+        "Traced speaker drift in TTS to multiple attention sinks; added a consistency token as a dedicated sink.",
+        "Built a benchmark for repeated-generation consistency: cross-output similarity and text-edit robustness.",
+        "Raised speaker similarity from 0.22 to 0.40 (decoder-only) and 0.28 (encoder-decoder) (KCC 2026)."
       ]
     },
     {
-      "name": "Thisisthepy Group",
-      "position": "Core Developer",
-      "startDate": "2024-07-01",
-      "endDate": "Present",
+      "name": "University of Illinois Urbana-Champaign",
+      "position": "Undergraduate Summer School",
+      "startDate": "2026-07-01",
+      "endDate": "2026-08-01",
+      "summary": "Image generation, few-step diffusion",
       "highlights": [
-        "Built the REPL UI and rendering layer for PyREPL, a cross-platform Python REPL for Android, iOS, and Desktop.",
-        "Integrated the CPython embedding API with Kotlin Multiplatform to run a native Python runtime on Android/iOS from a shared codebase.",
-        "Implemented a custom Jupyter kernel, embedding a Jupyter Notebook environment in the mobile app so code cells interact directly with live UI components.",
-        "Core developer of toolchain, a Python multiplatform build plugin for Kotlin Multiplatform Mobile workflows."
+        "Tested attention-gradient repair for object omission in 8-step SDXL-Lightning (131 human-labeled cases).",
+        "Step-2 repair 19.85% vs 9.16% control; 0% at step 6 despite persistent alignment (ICCE-Asia 2026)."
       ]
     }
   ],
   "projects": [
     {
-      "name": "PyREPL",
-      "summary": "UI-enabled Python REPL for Android, iOS, and desktop environments.",
-      "url": "https://github.com/thisisthepy/PyREPL"
-    },
-    {
-      "name": "toolchain",
-      "summary": "Python multiplatform build plugin/tool for Kotlin Multiplatform Mobile workflows.",
-      "url": "https://github.com/thisisthepy/pmm-toolchain"
-    },
-    {
       "name": "VoiceStudio",
       "summary": "Unified toolkit for text-style prompted speech synthesis and voice editing.",
       "url": "https://github.com/LatentForge/voicestudio"
+    },
+    {
+      "name": "lectural",
+      "summary": "PyPI package that turns video and audio into timestamped transcripts and OCR'd frames that agents can verify.",
+      "url": "https://github.com/haesol-shin/lectural"
+    },
+    {
+      "name": "Open-source contributions",
+      "summary": "Merged PRs improving fallback routing, session recovery, and usage reporting in oh-my-pi, gajae-code, tokscale.",
+      "url": "https://github.com/haesol-shin"
     }
   ],
   "awards": [
     {
-      "title": "Selected — Top 100 Teams (ongoing)",
-      "date": "2026",
-      "awarder": "2026 AI Champion Competition",
-      "summary": "MSIT / IITP"
+      "title": "Grand Prize (President's Award)",
+      "date": "2026-11",
+      "awarder": "CNU Multi-LLM AI Challenge",
+      "summary": ""
     },
     {
-      "title": "Best Paper Award",
-      "date": "2026",
-      "awarder": "Korea Computer Congress (KCC) 2026",
+      "title": "Outstanding Paper Award",
+      "date": "2026-06",
+      "awarder": "Korea Computer Congress (KCC)",
       "summary": "KIISE"
     },
     {
-      "title": "Selected — KT Digital Talent Scholarship",
-      "date": "2026",
-      "awarder": "KT Group Hope Sharing Foundation",
-      "summary": "KT Corporation"
+      "title": "Top 100 Research Teams",
+      "date": "2025, 2026",
+      "awarder": "AI Champion Competition",
+      "summary": "MSIT (2 consecutive years)"
     },
     {
-      "title": "Selected — Top 100 Teams",
-      "date": "2025",
-      "awarder": "2025 AI Champion Competition",
-      "summary": "MSIT / IITP"
+      "title": "KT Digital Talent Scholarship",
+      "date": "2026-03 – Present",
+      "awarder": "KT Group Hope Sharing Foundation",
+      "summary": ""
     },
     {
       "title": "Gold Prize (Director's Award)",
-      "date": "2024",
-      "awarder": "2024 Open Source Developers Competition — Student Division",
-      "summary": "MSIT / NIPA"
+      "date": "2024-12",
+      "awarder": "Open Source SW Developer Contest",
+      "summary": "MSIT"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "dAiv AI Academic Club, CNU",
+      "position": "Education Director",
+      "startDate": "2025-01-01",
+      "endDate": "2025-12-01",
+      "highlights": [
+        "Designed and taught a semester-long AI curriculum (Git, neural networks, Transformers, RL) for ~50 members."
+      ]
     }
   ],
   "skills": [
     {
       "name": "Languages",
-      "keywords": ["Python", "Kotlin", "Java", "C/C++"]
+      "keywords": [
+        "Python",
+        "Kotlin",
+        "Java",
+        "C/C++"
+      ]
     },
     {
       "name": "Frameworks",
-      "keywords": ["PyTorch", "Transformers"]
+      "keywords": [
+        "PyTorch",
+        "Hugging Face Transformers"
+      ]
     },
     {
       "name": "Tools",
-      "keywords": ["Git / GitHub", "Linux", "Gradle", "FastAPI"]
+      "keywords": [
+        "Git / GitHub",
+        "Linux",
+        "Gradle",
+        "FastAPI"
+      ]
     },
     {
       "name": "Interests",
-      "keywords": ["AI Agents", "Agentic Workflows", "Speech Synthesis", "Generative AI"]
+      "keywords": [
+        "Speech and Multimodal Generation",
+        "Attention and Conditioning in Generative Models"
+      ]
     }
   ]
 }

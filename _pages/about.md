@@ -20,15 +20,13 @@ announcements:
 
 I am an undergraduate student majoring in Artificial Intelligence at Chungnam National University.
 
-I am currently an undergraduate research assistant at DOLAB (Prof. Sangmook Kim), where I work on Text-to-Speech, speech synthesis, controllable speech generation, and generative AI. I am also actively exploring AI agents and agentic workflows, including contributing to open-source AI coding agent projects.
+I am currently an undergraduate researcher at DOLAB (Prof. Sangmook Kim), where I work on speech synthesis and speaker consistency. My research interests are speech and multimodal generation, and attention and conditioning in generative models.
 
 <!-- BEGIN:facts -->
-
 ### Research Interests
 
-- Text-to-Speech and speech synthesis
-- Controllable and style-consistent speech generation
-- Voice editing and voice style adaptation
+- Speech and multimodal generation
+- Attention and conditioning in generative models
 
 ### Education
 
@@ -37,6 +35,8 @@ I am currently an undergraduate research assistant at DOLAB (Prof. Sangmook Kim)
 
 ### Research Experience
 
-- **Undergraduate Researcher**, DO Lab  
- Sep. 2025 - Present
+- **Undergraduate Researcher**, DOLAB  
+  Sep. 2025 - Present
+- **Undergraduate Summer School**, UIUC  
+  Jul. 2026 - Aug. 2026
 <!-- END:facts -->

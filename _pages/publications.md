@@ -2,9 +2,13 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Publications will be added as available.
+description: "* equal contribution"
 nav: true
 nav_order: 2
 ---
 
-Publications will be added as available.
+<div class="publications">
+
+{% bibliography %}
+
+</div>
