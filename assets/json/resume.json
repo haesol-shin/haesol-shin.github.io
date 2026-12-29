@@ -3,7 +3,7 @@
     "name": "Haesol Shin",
     "label": "Undergraduate Researcher",
     "email": "haesol.me@gmail.com",
-    "summary": "Undergraduate student majoring in Artificial Intelligence at Chungnam National University. Undergraduate researcher at DOLAB (Prof. Sangmook Kim). Research interests: speech and multimodal generation; attention and conditioning in generative models.",
+    "summary": "Undergraduate student majoring in Artificial Intelligence at Chungnam National University. Undergraduate researcher at DOLAB (Prof. Sangmook Kim). Research interests: speech and multimodal models; attention and interpretability.",
     "location": {
       "city": "Daejeon",
       "countryCode": "KR",
@@ -129,7 +129,7 @@
     },
     {
       "name": "Interests",
-      "keywords": ["Speech and Multimodal Generation", "Attention and Conditioning in Generative Models"]
+      "keywords": ["Speech and Multimodal Models", "Attention and Interpretability"]
     }
   ]
 }
